@@ -10,9 +10,21 @@
 body {
   margin: 0;
   font-family: Georgia, serif;
-  background: #fff5f5;
   color: #49333b;
   text-align: center;
+
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.35),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("./Background.JPG");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
 }
 
 section {
@@ -84,20 +96,6 @@ footer {
   color: #987b84;
 }
   
-body {
-  background-image:
-    linear-gradient(
-      rgba(0, 0, 0, 0.55),
-      rgba(0, 0, 0, 0.65)
-    ),
-    url("./Background.JPG");
-
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-}
-
 </style>
 </head>
 
