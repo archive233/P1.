@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Waliyah ❤️</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #fff5f5;
+  color: #49333b;
+  text-align: center;
+}
+
+section {
+  padding: 38px 22px;
+  max-width: 650px;
+  margin: auto;
+}
+
+h1, h2 { color: #a64d68; }
+
+button {
+  background: #a64d68;
+  color: white;
+  border: 0;
+  padding: 14px 24px;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+input {
+  padding: 13px;
+  border: 1px solid #d9a6b5;
+  border-radius: 10px;
+  font-size: 16px;
+  margin: 12px;
+}
+
+#welcome, #letter, #fullLetter {
+  display: none;
+}
+
+#welcome { display: block; }
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px #00000010;
+  line-height: 1.85;
+  text-align: left;
+}
+
+.intro {
+  line-height: 1.9;
+  font-size: 17px;
+}
+
+.memories {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.memory {
+  background: #f8e1e8;
+  padding: 30px 8px;
+  border-radius: 12px;
+  color: #8c5264;
+}
+
+footer {
+  padding: 30px;
+  color: #a64d68;
+}
+
+.small {
+  font-size: 13px;
+  color: #987b84;
+}
+</style>
+</head>
+
+<body>
+
+<section id="welcome">
+  <h1>For Waliyah (Princess) ❤️</h1>
+  <p>There is something I've wanted you to read.</p>
+  <p>Before you continue, enter your date of birth.</p>
+
+  <input type="date" id="birthday">
+  <br>
+  <button onclick="unlock()">Open my letter</button>
+  <p id="error" style="color:red"></p>
+</section>
+
+<div id="letter">
+
+<section>
+  <h1>Waliyah,</h1>
+  <p class="small">A message from Mohammed</p>
+
+  <div class="card intro">
+    <p>I know there are probably things you don't want to hear from me anymore, and I understand why.</p>
+
+    <p>I'm not asking you to forget what happened or pretend everything is okay. I just wanted to take a moment to acknowledge the things I've done, the way I've hurt you, and the things I've finally come to understand.</p>
+
+    <p>I wrote this because there are things I should have said properly, and I hope you'll give me a few minutes to read them.</p>
+  </div>
+
+  <br>
+  <button onclick="showLetter()">Read what I couldn't properly say ❤️</button>
+</section>
+
+<div id="fullLetter">
+
+<section>
+  <h2>What I want you to know</h2>
+
+  <div class="card">
+
+    <p>From the first time we had a disagreement to the last, it was about me. I've had enough time to think about it and realise I wasn't considering how things would affect you enough.</p>
+
+    <p>From asking for forgiveness to doing another wrong over and over and over again. Everyone has a limit, and I've broken yours countless times.</p>
+
+    <p>You have proven to me you could bend your morals for me, and I keep destroying things. That has me thinking I lie to you by not being truthful and honest, and I've decided to say things even if they are out of line.</p>
+
+    <p>Secondly, one major thing I noticed too was that I tell people a lot of things about our friendship, and it's not supposed to be that way. I called you my best friend, and I tell my other friends things about you. It's not a good thing.</p>
+
+    <p>Lastly, this is just to let you know I'm fully aware of everything that happened, and I can say right now I've achieved a type of growth about friendship and relationships.</p>
+
+    <p>You can just talk. You need to do it.</p>
+
+    <p>And I'm sorry I put you through everything I did.</p>
+
+    <p>I had an intention to be your best friend, but how to do that was the issue. I didn't know how, and I keep saying I'm glad you were in my life to show me stuffs I had to know.</p>
+
+    <p>You might not forever forgive me, but we're human. Ever since 9th May 2025, I texted you till 3rd of December 2026. I valued every single moment we had.</p>
+
+    <p>It's not a lie. I do appreciate you, and I want you to know that I never took you for granted. My actions destroyed everything.</p>
+
+    <p>I'm still open to making things right, but I understand that it's your decision.</p>
+
+    <p>Yours sincerely,<br><strong>Mohammed</strong></p>
+
+  </div>
+</section>
+
+
+<section>
+  <h2>Memories We Shared 📸</h2>
+  <p>A few moments worth keeping.</p>
+
+  <div class="memories">
+    <img src="memory1.jpg" alt="Memory one"
+         style="width:100%; border-radius:12px;">
+
+    <img src="memory2.jpg" alt="Memory two"
+         style="width:100%; border-radius:12px;">
+
+    <img src="memory3.jpg" alt="Memory three"
+         style="width:100%; border-radius:12px;">
+
+    <img src="memory4.jpg" alt="Memory four"
+         style="width:100%; border-radius:12px;">
+    
+  </div>
+</section>
+
+  
+<section>
+  <h2>One More Memory 🎥</h2>
+  <p>Another moment I wanted to keep.</p>
+
+  <video controls playsinline preload="metadata"
+         style="width:100%; border-radius:15px;">
+    <source src="memory.mp4" type="video/mp4">
+    Your browser does not support video playback.
+  </video>
+</section>
+
+
+
+<section>
+  <h2>Happy New Year 2027 ❤️</h2>
+  <p>I wish you the best. May this year bring you happiness, peace and everything good you deserve.</p>
+  <p>— Mohammed</p>
+</section>
+
+</div>
+</div>
+
+<script>
+function unlock() {
+  const birthday = document.getElementById("birthday").value;
+
+  if (birthday === "2003-06-06") {
+    document.getElementById("welcome").style.display = "none";
+    document.getElementById("letter").style.display = "block";
+  } else {
+    document.getElementById("error").textContent =
+      "That's not the right date. Please try again.";
+  }
+}
+
+function showLetter() {
+  document.getElementById("fullLetter").style.display = "block";
+  document.getElementById("fullLetter").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+</script>
+
+</body>
+</html>
